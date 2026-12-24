@@ -1,12 +1,8 @@
-/.idea/
-/.vscode/
-/build_*/
-/cache/
-/node_modules/
-/vendor/
-/source/assets/build/*
-/source/assets/build/icons/spritemap.svg
-npm-debug.log
-yarn-error.log
-# Local Netlify folder
-.netlify
+.wrangler/
+node_modules/
+vendor/
+build_local/
+build_production/
+.idea/
+.DS_Store
+.env

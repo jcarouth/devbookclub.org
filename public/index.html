@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Dev Book Club</title>
+
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta http-equiv="x-ua-compatible" content="ie=edge">
+        <meta name="referrer" content="always">
+
+        <meta name="description" content="As developers we need to constantly learn and grow. The Dev Book Club is a chance to read through and discuss what you are learning with fellow devs of all skill levels and backgrounds.">
+
+        <meta property="og:site_name" content="Dev Book Club">
+        <meta property="og:url" content="https://devbookclub.org/">
+        <meta property="og:title" content="Dev Book Club">
+        <meta property="og:description" content="As developers we need to constantly learn and grow. The Dev Book Club is a chance to read through and discuss what you are learning with fellow devs of all skill levels and backgrounds.">
+
+        <meta property="twitter:card" content="summary_large_image">
+        <meta property="twitter:site" content="@_devbookclub">
+        <meta property="twitter:creator" content="@_devbookclub">
+        <meta property="twitter:image" content="https://devbookclub.org/assets/images/static/devbookclub-twitter-large.png">
+
+        <link rel="preconnect" href="https://fonts.gstatic.com">
+        <link rel="canonical" href="https://devbookclub.org/">
+        <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="/assets/build/css/main.css?id=1e0d8a249f1432312d1f">
+
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+        <link rel="manifest" href="/site.webmanifest">
+        <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+        <meta name="msapplication-TileColor" content="#2b5797">
+        <meta name="theme-color" content="#fafafa">
+
+        <style>
+            [x-cloak] {
+                display: none !important;
+            }
+        </style>
+
+                <script src="https://cdn.usefathom.com/script.js" data-site="BSPWFCNX" defer></script>
+                <script defer src="/assets/build/js/main.js?id=96ea3d5b57ab3da4a418"></script>
+    </head>
+    <body class="flex flex-col min-h-screen bg-white font-sans antialiased text-gray-800">
+        <header x-data="{ navOpen: false}" class="bg-gradient-to-b from-gray-900 to-gray-700 text-white">
+            <div class="container flex max-w-6xl mx-auto px-3 py-3 items-center">
+                <div class="flex-shrink-0">
+                    <a class="flex space-x-2" href="/">
+                        <svg class="w-8 h-8 fill-current">
+                            <title class="sr-only">Dev Book Club</title>
+                            <use xlink:href="/assets/build/icons/spritemap.svg#sprite-logo-solid"></use>
+                        </svg>
+                        <div class="my-auto font-brand text-3xl tracking-wide">Dev Book Club</div>
+                    </a>
+                </div>
+                <div class="flex-grow">
+                    <nav class="hidden md:flex md:flex-row justify-end space-x-6">
+                        <a class="text-sm uppercase leading-9" href="/pages/about/">About</a>
+                        <a class="text-sm uppercase leading-9" href="/pages/code-of-conduct/">Code of Conduct</a>
+                    </nav>
+                    <span @click="navOpen = !navOpen" class="my-auto md:hidden">
+                        <svg class="w-4 h-4 ml-auto fill-current">
+                            <use x-show="navOpen === false" xlink:href="/assets/build/icons/spritemap.svg#sprite-bars"></use>
+                            <use x-cloak x-show="navOpen === true" xlink:href="/assets/build/icons/spritemap.svg#sprite-times"></use>
+                        </svg>
+                    </span>
+                </div>
+
+            </div>
+
+            <div x-cloak x-show="navOpen === true" class="px-5 py-3 flex flex-col md:hidden space-y-2 text-lg">
+                <a class="text-sm uppercase" href="/pages/about/">About</a>
+                <a class="text-sm uppercase" href="/pages/code-of-conduct/">Code of Conduct</a>
+            </div>
+        </header>
+
+        <main class="h-full mb-auto" role="main">
+            <h1 class="hidden">Dev Book Club</h1>
+
+<div>
+    <div class="relative">
+        <div class="">
+            <div class="relative shadow-xl sm:overflow-hidden">
+                <div class="absolute inset-0">
+                    <img class="h-full w-full object-cover" src="/assets/images/bookshelf-lg.jpg" alt="Technical books on a bookshelf">
+                    <div class="absolute inset-0 bg-gradient-to-b from-gray-800 to-gray-400" style="mix-blend-mode: multiply;"></div>
+                </div>
+                <div class="relative px-4 py-16 sm:px-6 sm:py-24 lg:py-32 lg:px-8">
+                    <div class="max-w-3xl sm:w-3/4 lg:w-7/12 mx-auto text-white">
+                        <div class="text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">
+                            Refactoring by Martin Fowler
+                        </div>
+                        <p class="mt-6 max-w-lg mx-auto text-xl sm:max-w-3xl">
+                            The Dev Book Club is currently reading Refactoring: Improving the Design of Existing Code by Martin Fowler (Second Edition.)
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="max-w-6xl mx-auto px-3">
+    <div class="max-w-3xl mx-auto">
+        <h2 class="mt-12 pb-2 text-2xl font-semibold border-b-2 border-gray-300">Books We Discuss</h2>
+        <div class="mt-8 grid gap-16 lg:grid-cols-2 lg:gap-x-5 lg:gap-y-12">
+            <div class="flex flex-row">
+                <img class="w-24 self-start" src="/assets/images/books/covers/refactoring-second-cover-sm.jpg">
+                <div class="w-full px-3">
+                    <div class="text-xl font-semibold">Refactoring (2nd Edition)</div>
+                    <span class="font-serif">by Martin Fowler</span>
+                    <div class="w-2/3 md:w-1/4 lg:w-2/3 mt-8 py-2 rounded-md shadow-md text-center bg-gradient-to-b from-blue-800 to-blue-600 text-white">
+                        <a href="https://youtube.com/playlist?list=PLH1fn6y2samvyaQW5NvQzGUfR5TOIOw5T">Watch on YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-row">
+                <img class="w-24 self-start" src="/assets/images/books/covers/clean-code-cover-sm.jpg">
+                <div class="w-full px-3">
+                    <div class="text-xl font-semibold">Clean Code</div>
+                    <span class="font-serif">by Robert Martin</span>
+                    <div class="w-2/3 md:w-1/4 lg:w-2/3 mt-8 py-2 rounded-md shadow-md text-center bg-gradient-to-b from-blue-800 to-blue-600 text-white">
+                        <a href="https://www.youtube.com/playlist?list=PLH1fn6y2samt0xfBGC26-1M3pzPImN3p2">Watch on YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-row">
+                <img class="w-24 self-start" src="/assets/images/books/covers/iddd-cover-sm.jpg">
+                <div class="w-full px-3">
+                    <div class="text-xl font-semibold">Implementing Domain Driven Design</div>
+                    <span class="font-serif">by Vaughn Vernon</span>
+                    <div class="w-2/3 md:w-1/4 lg:w-2/3 mt-8 py-2 rounded-md shadow-md text-center bg-gradient-to-b from-blue-800 to-blue-600 text-white">
+                        <a href="https://www.youtube.com/playlist?list=PLH1fn6y2samuYrgRf01Ne78_lXCW43hgX">
+                            Watch on YouTube
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+        </main>
+
+        <footer class="px-3 bg-gray-900 text-white">
+            <hr class="container max-w-6xl mx-auto mt-8 border-gray-500">
+            <div class="container max-w-6xl mx-auto py-8 lg:flex lg:items-center lg:justify-between space-y-6 lg:space-y-0">
+                <div class="space-x-6 flex items-center justify-center lg:order-2">
+                    <a class="" href="https://twitter.com/_devbookclub" rel="noopener" target="_blank" aria-label="Follow @_devbookclub  on Twitter">
+                        <svg class="w-6 h-6 fill-current"><use xlink:href="/assets/build/icons/spritemap.svg#sprite-twitter"></use></svg>
+                    </a>
+                    <a class="" href="https://www.youtube.com/user/devbookclub" aria-label="Subscribe to DevBookClub on YouTube" rel="noopener" target="_blank">
+                        <svg class="w-6 h-6 fill-current"><use xlink:href="/assets/build/icons/spritemap.svg#sprite-youtube"></use></svg>
+                    </a>
+                    <a href="https://join.slack.com/t/thedevbookclub/shared_invite/zt-myoznyjb-q3LqO5XAO1IKtx28zbk9ew" rel="noopener" aria-label="Join us on Slack">
+                        <svg class="w-6 h-6 fill-current"><use xlink:href="/assets/build/icons/spritemap.svg#sprite-slack"></use></svg>
+                    </a>
+                    <a href="https://discord.gg/U4M7ZVfM6u" rel="noopener" aria-label="Join DevBookClub on Discord">
+                        <svg class="w-6 h-6 fill-current"><use xlink:href="/assets/build/icons/spritemap.svg#sprite-discord"></use></svg>
+                    </a>
+                </div>
+                <p class="lg:order-1 text-center lg:text-left">&copy; 2021 Dev Book Club. All rights reserved. A <a class="underline" href="https://twitter.com/jcarouth">Jeff Carouth</a> project. <a class="underline" href="/pages/privacy-policy/">Privacy policy</a>.</p>
+            </div>
+        </footer>
+    </body>
+</html>
