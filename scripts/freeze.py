@@ -46,14 +46,15 @@ for page in root.rglob("*.html"):
     # Contact form and the sentence pointing at it
     t = re.sub(r'\s*<div class="my-20">\s*<form.*?</form>\s*</div>', "", t, flags=re.S)
     t = t.replace(", or use the form below to send us a message.", ".")
-    t = t.replace('via Twitter <a href="https://twitter.com/_devbookclub">@_devbookclub</a>.',
-                  'or via Twitter <a href="https://twitter.com/_devbookclub">@_devbookclub</a>.')
+    t = t.replace(', via Twitter <a href="https://twitter.com/_devbookclub">@_devbookclub</a>.',
+                  ', or via Twitter <a href="https://twitter.com/_devbookclub">@_devbookclub</a>.')
 
     # Nav links to the RSVP pages (desktop and mobile menus)
     t = re.sub(r'\s*<a class="text-sm uppercase[^"]*" href="/rsvp(?:-uk)?/">[^<]*</a>', "", t)
 
     # Homepage hero: RSVP call to action
     t = t.replace(" Join the conversation by submitting your RSVP now.", "")
+    t = t.replace("The Dev Book Club is currently reading Refactoring", "The Dev Book Club read Refactoring")
     t = re.sub(r'\s*<div class="mt-10 flex flex-row space-x-10">\s*<a href="/rsvp/".*?</div>', "", t, flags=re.S)
 
     # Book page: "Reserve your spot" button
